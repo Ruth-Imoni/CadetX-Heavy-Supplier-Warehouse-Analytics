@@ -166,7 +166,7 @@ FROM sales_orders_lines AS l
 JOIN sales_orders_header AS h ON l.so_id = h.so_id
 JOIN products AS p ON l.product_id = p.product_id
 WHERE h.order_status = 'Delivered';
-```sql
+```
 
 ---
 
